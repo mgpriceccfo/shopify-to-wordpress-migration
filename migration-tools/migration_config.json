@@ -1,0 +1,32 @@
+{
+  "shopify": {
+    "store_url": "your-store.myshopify.com",
+    "api_key": "your_api_key_here",
+    "api_secret": "your_api_secret_here",
+    "access_token": "your_access_token_here",
+    "note": "Fill in your Shopify API credentials when ready"
+  },
+  "wordpress": {
+    "url": "http://localhost:8080",
+    "username": "admin",
+    "password": "admin",
+    "api_base": "/wp-json/wc/v3/",
+    "note": "WordPress will be accessible at localhost:8080"
+  },
+  "migration": {
+    "batch_size": 50,
+    "image_download": true,
+    "create_redirects": true,
+    "backup_before": true,
+    "test_mode": true
+  },
+  "wpmu_dev": {
+    "plugins_to_install": [
+      "smush-pro",
+      "hummingbird-pro", 
+      "defender-pro",
+      "snapshot-pro"
+    ],
+    "note": "WPMU DEV plugins - requires membership"
+  }
+}
